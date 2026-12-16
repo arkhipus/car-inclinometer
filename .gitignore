@@ -1,0 +1,15 @@
+# Arduino build output
+/build/
+*.ino.bin
+*.ino.bootloader.bin
+*.ino.partitions.bin
+*.ino.merged.bin
+*.ino.elf
+*.ino.hex
+*.ino.map
+*.ino.uf2
+
+# Local editor and macOS files
+.DS_Store
+*.swp
+*.swo
